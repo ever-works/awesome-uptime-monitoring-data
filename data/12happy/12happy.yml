@@ -1,7 +1,7 @@
 name: 12happy
 description: Hosted uptime monitoring and public status pages for websites, APIs,
-  servers and cron jobs. Every failure is confirmed from a second location before
-  alerting. Free plan with 50 monitors checked every 5 minutes; Pro from $12 a
+  servers and cron jobs. By default a failure is confirmed from a second location
+  before alerting. Free plan with 50 monitors checked every 5 minutes; Pro from $12 a
   month.
 source_url: https://www.12hpy.com/?utm_source=ever-works&utm_medium=listing&utm_campaign=listings-2026-11
 category: Uptime & Website Monitoring
@@ -15,7 +15,7 @@ featured: false
 markdown: |-
   ## Overview
 
-  12happy checks websites, APIs, servers and cron jobs and alerts you when one goes down. Every failure is confirmed from a second location before anyone is alerted.
+  12happy checks websites, APIs, servers and cron jobs and alerts you when one goes down. By default a failure is confirmed from a second location before anyone is alerted.
 
   ## Features
 
@@ -29,5 +29,6 @@ markdown: |-
 
   - Free: 50 monitors, checked every 5 minutes
   - Pro: $15 a month ($12 billed yearly), 100 monitors as often as every 30 seconds
+  - Agency: $49 a month ($39 billed yearly), a separate workspace for each client and a monthly or weekly branded report to each client
 brand: 12happy
 updated_at: 2026-11-29 21:30

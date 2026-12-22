@@ -1,6 +1,6 @@
 ## Overview
 
-12happy checks websites, APIs, servers and cron jobs and alerts you when one goes down. Every failure is confirmed from a second location before anyone is alerted.
+12happy checks websites, APIs, servers and cron jobs and alerts you when one goes down. By default a failure is confirmed from a second location before anyone is alerted.
 
 ## Features
 
@@ -14,3 +14,4 @@
 
 - Free: 50 monitors, checked every 5 minutes
 - Pro: $15 a month ($12 billed yearly), 100 monitors as often as every 30 seconds
+- Agency: $49 a month ($39 billed yearly), a separate workspace for each client and a monthly or weekly branded report to each client
