@@ -1,0 +1,12 @@
+name: "UptimeGoat"
+description: "UptimeGoat checks websites and APIs every 1 to 3 minutes, emails you when one goes down and records response times. Higher plans add a public status page. Paid, from $6.99 a month."
+source_url: "https://bizgoat.io/products/uptime"
+category: "Uptime & Website Monitoring"
+tags:
+  - "uptime"
+  - "website-monitoring"
+  - "status-pages"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/bizgoat.io.ico"
+markdown: "## Overview\n\nUptimeGoat is uptime monitoring for small teams and freelancers, made by BizGoat. It checks each address every 3 minutes on Starter and every minute on Pro and Agency, sends an email when a check fails and keeps the response time history. Alerts are by email only, and checks run from one location.\n\n## Pricing\n\nPaid, with no free plan. Starter is $6.99 a month for 10 monitors, Pro is $26.99 a month for 50 monitors and a public status page, and Agency is $49.99 a month for unlimited monitors and status pages without the UptimeGoat footer.\n\n## Links\n\n- Website: <https://bizgoat.io/products/uptime>\n- FAQ: <https://bizgoat.io/products/uptime/faq>\n"
+updated_at: "2026-12-25 08:10"
