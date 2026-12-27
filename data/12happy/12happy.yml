@@ -9,6 +9,7 @@ tags:
   - uptime-monitoring
   - status-pages
   - heartbeat-monitoring
+  - visual-monitoring
   - free-plan
   - mcp
 featured: false
@@ -21,9 +22,11 @@ markdown: |-
 
   - HTTP(S), keyword, ping and TCP port monitors
   - Heartbeat (cron) and DNS monitors on Pro
+  - Visual monitors on Pro and Agency: a scheduled screenshot is compared with a reference, and you are alerted when the page is blank or differs by more than the level you set
   - Public status pages with 90 days of uptime, on your own domain on paid plans
-  - Alerts by email, Slack, Telegram and push to the iPhone and Android apps; SMS and webhooks on paid plans
+  - Alerts by email, Slack, Telegram and push to the iPhone and Android apps; SMS, webhooks and PagerDuty on paid plans
   - REST API and an open-source MCP server for AI assistants
+  - A website check for AI assistants that support remote MCP servers, with no account or key: https://mcp.12hpy.com/v1
 
   ## Pricing
 
@@ -31,4 +34,4 @@ markdown: |-
   - Pro: $15 a month ($12 billed yearly), 100 monitors as often as every 30 seconds
   - Agency: $49 a month ($39 billed yearly), a separate workspace for each client and a monthly or weekly branded report to each client
 brand: 12happy
-updated_at: 2026-11-29 21:30
+updated_at: 2026-12-27 21:29
