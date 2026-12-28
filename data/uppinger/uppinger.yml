@@ -1,0 +1,13 @@
+name: "Uppinger"
+description: "Uptime monitor for websites, APIs, TCP ports and hosts, with SSL expiry alerts and a public status page. Free for 5 monitors at five-minute checks; paid passes are one-time payments for a year and do not renew."
+source_url: "https://uppinger.com/"
+category: "Uptime & Website Monitoring"
+tags:
+  - "uptime-monitoring"
+  - "ssl-monitoring"
+  - "status-pages"
+  - "free-plan"
+  - "mcp"
+icon_url: "https://uppinger.com/static/theme/images/apple-touch-icon.png"
+markdown: "## Overview\n\nUppinger checks websites and APIs for HTTP status, response time and a keyword on the page, watches SSL certificates, and checks TCP ports and hosts by ping. A failed check is repeated after 20 seconds before an alert goes out by email, Telegram, Slack, Discord or webhook.\n\n## Features\n\n- HTTP, keyword, SSL, TCP port and ping monitors\n- SSL expiry alerts 30, 14, 7 and 1 days ahead on paid passes\n- Public status page that updates from the checks themselves\n- REST API and an MCP endpoint; the check_url, check_ssl and check_port tools work without a key\n- Free tools without sign-up: SSL checker, website down checker, ping and port check, HTTP headers check\n\n## Good to know\n\nChecks run from one location in France, so there is no multi-region confirmation.\n\n## Pricing\n\nFree plan with 5 monitors and five-minute checks, no card, commercial use allowed. Pro is $5 paid once for one year with 50 monitors, one-minute checks and one status page. Agency is $19 paid once for one year with 250 monitors and five status pages. Passes never renew by themselves.\n\n## Links\n\n- Website: <https://uppinger.com/>\n- Pricing: <https://uppinger.com/pricing/>\n- API and MCP docs: <https://uppinger.com/docs/api/>\n"
+updated_at: "2026-12-28 12:00"
