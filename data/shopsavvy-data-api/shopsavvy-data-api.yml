@@ -1,0 +1,10 @@
+name: "ShopSavvy Data API"
+description: "The ShopSavvy Data API is a REST API that turns a barcode, ASIN, product URL, model number or MPN into the product record, current prices from tens of thousands of retailers and price history back to 2011. 30M+ products, SDKs in 10 languages, JSON or CSV."
+source_url: "https://shopsavvy.com/data"
+category: "Uptime & Website Monitoring"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/shopsavvy.com.ico"
+markdown: "## Pricing\n\nPaid plans billed monthly, every 6 months or yearly. The entry plan has a 14-day trial with monthly billing. Plans: shopsavvy.com/data#pricing.\n\n## Links\n\n- Website: <https://shopsavvy.com/data>\n- Pricing: <https://shopsavvy.com/data#pricing>\n"
+updated_at: "2026-12-30 06:37"
